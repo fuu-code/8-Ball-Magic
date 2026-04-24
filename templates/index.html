@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" content="width=device-width, initial-scale=1.0" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>8 Ball Magic</title>
+    <link rel="stylesheet" href="../static/css/style.css" />
+  </head>
+  <body>
+    <div class="content">
+
+      <h2 class="answer">{{ answer }}</h1>
+
+      <h3 class="question">{{ question }}</h2>
+
+      <form method="POST">
+        <input
+          type="text"
+          id="name"
+          name="name"
+          placeholder="Type a question here..."
+          autocomplete="off"
+        /><br />
+        <button class="btn" type="submit">The Anwer</button>
+      </form>
+      <button class="btn">
+        <a href="{{ url_for('home') }}">Home</a>
+      </button><br/>
+          <h4>8 BALL MAGIC</h4>
+
+    </div>
+  </body>
+</html>
